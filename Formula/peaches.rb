@@ -3,15 +3,15 @@ class Peaches < Formula
 
   desc "Programmable Python source verification, advice, and test execution"
   homepage "https://github.com/wispsy/peaches"
-  url "https://files.pythonhosted.org/packages/source/p/peaches/peaches-0.8.0.tar.gz"
-  sha256 "8afb2c9d2516938fb784025ac45c9152e6f4d6d48ca75f3be96a70093d5e9d05"
+  url "https://files.pythonhosted.org/packages/12/80/94646ee79ddb9d5d9279091e330c8a82b1d75409a24a5e39ee6d1c8a6482/peaches-0.8.1.tar.gz"
+  sha256 "7eaecec6f14c67cce1720873c81e89ecd6a8ebb3edc66e91fde2f6ffc2f48210"
   license "MIT"
 
   depends_on "python@3.14"
 
   resource "evok-build" do
-    url "https://files.pythonhosted.org/packages/c1/ff/28edca24b791f368cd0bce19bdeefc213ae81c3ef558ac715c90b8d6fcef/evok_build-0.2.0-py3-none-any.whl"
-    sha256 "6d63ddd589efb10136fa724483ac89955664404253cb7bd2035e648f62ad1940"
+    url "https://files.pythonhosted.org/packages/26/05/8afc2bd5551be8e37558b8a1fafbc38e05ff3b5ab4638d2b0ceab8d04aa1/evok_build-0.2.1-py3-none-any.whl"
+    sha256 "0f98a772d1bedcf3bec4c530119e179c9dfb4677bea33d929fbd1f6cf3d56fb2"
   end
 
   resource "packaging" do

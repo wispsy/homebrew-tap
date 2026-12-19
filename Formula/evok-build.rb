@@ -3,8 +3,8 @@ class EvokBuild < Formula
 
   desc "Programmable Python build backend for Evok"
   homepage "https://github.com/wispsy/evok/tree/main/packages/evok-build"
-  url "https://files.pythonhosted.org/packages/source/e/evok-build/evok_build-0.2.0.tar.gz"
-  sha256 "697b08d07fbc9e914eefd135f1e5d7513ab1214a251b77f6f52c9f295497d5fe"
+  url "https://files.pythonhosted.org/packages/d3/55/5f3e1cd4cfeb4d467358615fcd625e650597a4e9c04beef48ae989bb6110/evok_build-0.2.1.tar.gz"
+  sha256 "9885a3709665f5a17a766c02b89f73148a4d16fc42fd77b6c9fac3cf4706576f"
   license "MIT"
 
   depends_on "python@3.14"
