@@ -15,8 +15,10 @@ brew tap wispsy/tap
 | Formula | Description | Installation |
 |---|---|---|
 | **[clownfish](Formula/clownfish.rb)** | Lightweight, zero-dependency modern terminal emulator | `brew install clownfish` |
-| **[evok](Formula/evok.rb)** | Pure-Python high-performance package manager and virtualization runtime | `brew install evok` |
+| **[evok](Formula/evok.rb)** | Programmable Python package management and builds | `brew install evok` |
+| **[evok-build](Formula/evok-build.rb)** | Programmable PEP 517 backend for Python distributions | `brew install evok-build` |
 | **[immunity](Formula/immunity.rb)** | Ahead-of-time (AOT) compiled Zsh plugin manager in Python | `brew install immunity` |
+| **[peaches](Formula/peaches.rb)** | Programmable Python source verification, advice, and test execution | `brew install peaches` |
 
 ## Available Casks
 
@@ -26,11 +28,10 @@ brew tap wispsy/tap
 
 ## Current application artifacts
 
-The formulas select Evok 0.1.2 and Clownfish 0.6.5 from their verified PyPI
-source distributions. The Clownfish 0.6.5 standalone cask selects the exact
-qualified GitHub archive and requires Apple Silicon (arm64); the formula uses
-its selected Homebrew Python/Tk runtime. Formula/cask source hashes identify
-immutable downloads independently of repository main branches.
+The formulae select published PyPI source distributions and checksum-pinned
+dependencies. The standalone Clownfish cask selects the qualified GitHub
+archive for Apple Silicon (arm64). The Clownfish formula uses Homebrew's
+Python and Tk runtimes.
 
 [Wispsy release inventory](https://github.com/wispsy/wispsy/blob/main/docs/releases/STATUS.md)
 compares PyPI versions with current source and records remaining release gates.
