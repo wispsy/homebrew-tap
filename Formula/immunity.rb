@@ -3,8 +3,8 @@ class Immunity < Formula
 
   desc "Ahead-of-time (AOT) compiled Zsh plugin manager in Python"
   homepage "https://github.com/wispsy/immunity"
-  url "https://files.pythonhosted.org/packages/source/i/immunity/immunity-0.2.0.tar.gz"
-  sha256 "4fecbffe2f3ce63c597aa1a425af625345e50789d0b2737be305f4865190137c"
+  url "https://files.pythonhosted.org/packages/source/i/immunity/immunity-0.2.1.tar.gz"
+  sha256 "b4543378798691b12f9911351edfb462d0f83f3ef9ef2a8615f334a0e84d63f1"
   license "MIT"
 
   depends_on "python@3.14"
