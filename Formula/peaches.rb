@@ -3,15 +3,15 @@ class Peaches < Formula
 
   desc "Programmable Python source verification, advice, and test execution"
   homepage "https://github.com/wispsy/peaches"
-  url "https://files.pythonhosted.org/packages/12/80/94646ee79ddb9d5d9279091e330c8a82b1d75409a24a5e39ee6d1c8a6482/peaches-0.8.1.tar.gz"
-  sha256 "7eaecec6f14c67cce1720873c81e89ecd6a8ebb3edc66e91fde2f6ffc2f48210"
+  url "https://files.pythonhosted.org/packages/7d/70/3e93b6acd20f4705a08cea752e1db44399f7934ebde4d2b6d65e5d1204d6/peaches-0.11.0.tar.gz"
+  sha256 "51e6a2308d528ac4b9e326a29e8b5742774f413ac955ea4e7e093ecee4b87af9"
   license "MIT"
 
   depends_on "python@3.14"
 
   resource "evok-build" do
-    url "https://files.pythonhosted.org/packages/26/05/8afc2bd5551be8e37558b8a1fafbc38e05ff3b5ab4638d2b0ceab8d04aa1/evok_build-0.2.1-py3-none-any.whl"
-    sha256 "0f98a772d1bedcf3bec4c530119e179c9dfb4677bea33d929fbd1f6cf3d56fb2"
+    url "https://files.pythonhosted.org/packages/5b/d4/daf45c533a3fc6836c2113aa3d6800584ecfbf4263c96c48a2d84be9e5a5/evok_build-0.2.2-py3-none-any.whl"
+    sha256 "80487c6b32f6600e401c4cc42174f3641552d2d48a548f06bdaf81d1b1c1b3d0"
   end
 
   resource "packaging" do
@@ -20,8 +20,8 @@ class Peaches < Formula
   end
 
   resource "parse-py3" do
-    url "https://files.pythonhosted.org/packages/62/67/848010fecd908c0db65acdd42d84257acf23c9dfd5ba75d425fec24cb9b5/parse_py3-0.1.0-py3-none-any.whl"
-    sha256 "d5946ff37190b7cafbd4c38afeb86b16d2aaee122a4423c6a4fa4b1c9866bcd3"
+    url "https://files.pythonhosted.org/packages/3c/a5/368b7744ac7fee7eaf4855e999e481609c192024c7466e0e3820165efb73/parse_py3-0.1.1-py3-none-any.whl"
+    sha256 "019520a253e378fc11e1e1f6c10312f606cfca10c147f6d4e2e8681b6578f603"
   end
 
   def install
