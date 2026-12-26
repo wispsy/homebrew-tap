@@ -3,8 +3,8 @@ class Peaches < Formula
 
   desc "Programmable Python source verification, advice, and test execution"
   homepage "https://github.com/wispsy/peaches"
-  url "https://files.pythonhosted.org/packages/7d/70/3e93b6acd20f4705a08cea752e1db44399f7934ebde4d2b6d65e5d1204d6/peaches-0.11.0.tar.gz"
-  sha256 "51e6a2308d528ac4b9e326a29e8b5742774f413ac955ea4e7e093ecee4b87af9"
+  url "https://files.pythonhosted.org/packages/14/97/7ce455d940a56e3958fd4c2396e0426c604cff843160e2d63df5c8e600cc/peaches-0.12.0.tar.gz"
+  sha256 "a0f53e235855c9efa96e47d195ce8efae338dffb311357a73c53f2e098ef9855"
   license "MIT"
 
   depends_on "python@3.14"

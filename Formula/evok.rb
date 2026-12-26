@@ -3,8 +3,8 @@ class Evok < Formula
 
   desc "Programmable Python package management and builds"
   homepage "https://github.com/wispsy/evok"
-  url "https://files.pythonhosted.org/packages/5c/3c/d1c56d608c44a8ed2b87525b58120f4ccc136f2bb8343497b3082d3adbdf/evok-0.11.0.tar.gz"
-  sha256 "c5d88d1eb841494f45bc41d78150dfa687a1bcb0d9322fe5ea7635cc492e54bf"
+  url "https://files.pythonhosted.org/packages/17/e2/efb23d4c09e25a504a5e674d362f00714a3673a37d82e65dcbc11e556b9a/evok-0.12.0.tar.gz"
+  sha256 "123fabc418249a2e8e89edfb715bfdf57414419c6168c1e30dd05193a64a68e5"
   license "MIT"
 
   depends_on "python@3.14"
