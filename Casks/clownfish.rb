@@ -1,6 +1,6 @@
 cask "clownfish" do
-  version "0.7.1"
-  sha256 "da415841aa4428565d89bf10bba559478a283d2b31ae34485e4347583d72fd3f"
+  version "0.8.0"
+  sha256 "40303b286b389527cde45ef4110e42c8e5664581f901f1dfaa1b5315ec968ee1"
 
   url "https://github.com/wispsy/clownfish/releases/download/v#{version}/Clownfish-v#{version}-macos.zip"
   name "Clownfish"
