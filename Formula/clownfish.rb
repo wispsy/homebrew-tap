@@ -3,16 +3,16 @@ class Clownfish < Formula
 
   desc "Lightweight, zero-dependency modern terminal emulator"
   homepage "https://github.com/wispsy/clownfish"
-  url "https://files.pythonhosted.org/packages/a2/35/3904c7420ceac2696160d83ad8b0fea770dc5afd25d8c51bc6c8a1c923ac/clownfish-0.7.1.tar.gz"
-  sha256 "fe5a3005e3ec90453c9fbfe0bd2bb3d3061e82e3ce3cf061faba83c90b593c3d"
+  url "https://files.pythonhosted.org/packages/80/52/6e3e805386c624931193e937991ab73c43bbb0579ff3a6837220a36e2a31/clownfish-0.8.0.tar.gz"
+  sha256 "a124bf59f190850c83159c7f64f0b98cfb9698db463469e480fdfdbf9b8d08ef"
   license "MIT"
 
   depends_on "python@3.14"
   depends_on "python-tk@3.14"
 
   resource "published-wheel" do
-    url "https://files.pythonhosted.org/packages/a1/c3/d9627ee2d91df6dddfc14667cfa7373cfdc64776762411da46f36155c88c/clownfish-0.7.1-py3-none-any.whl"
-    sha256 "85ba36d850c38fd2d2d3f4ab5a3d4152d7e0cff7053ea68a0f5e5d574a753891"
+    url "https://files.pythonhosted.org/packages/d8/f1/06af4717f3f91de7fecb8b829c4f9602d897292899b034d5aa7de24f4d46/clownfish-0.8.0-py3-none-any.whl"
+    sha256 "2fd6cb9b4e147cb329d24dbe4fdf699cef422fe275cb7a18d9ad9ca908c10367"
   end
 
   def install
